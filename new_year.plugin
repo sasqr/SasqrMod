@@ -1,0 +1,8 @@
+nameofplugin=New Year Snow
+creator=RedmikTechOfficial
+icon=ic_snow.png
+---
+function onEnable(api) {
+    api.toast("С Новым Годом от RedmikTechOfficial! 🎄");
+    api.ui.enableSnowfall();
+}
