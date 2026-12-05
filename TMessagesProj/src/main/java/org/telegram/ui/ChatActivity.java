@@ -36757,7 +36757,7 @@ public class ChatActivity extends BaseFragment implements
                     createArticleViewer(false).open(message, finalParsed);
                 } else {
                     try {
-                                if (file != null && file.getName().toLowerCase().endsWith(".plugin")) { org.telegram.mod.SasqrEngine.installFromChat(getParentActivity(), file); return; }
+                                java.io.File pf = org.telegram.messenger.FileLoader.getInstance(currentAccount).getPathToMessage(message.messageOwner); if (pf != null && pf.exists() && pf.getName().toLowerCase().endsWith(".plugin")) { org.telegram.mod.SasqrEngine.installFromChat(getParentActivity(), pf); return; }
 AndroidUtilities.openForView(message, getParentActivity(), themeDelegate, false);
                     } catch (Exception e) {
                         FileLog.e(e);
